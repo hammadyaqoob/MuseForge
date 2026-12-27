@@ -1,5 +1,5 @@
-# 🎬 OmniFlow — Multi-Account Video & Image Generator
-*Ultra-fast, multi-threaded Google Flow automation platform with Master Admin Licensing & Free Image Engine.*
+# 🎬 Muse Forge — Creative AI Video & Image Engine
+*Ultra-fast, multi-threaded AI video & image studio with Master Admin Licensing & Promo Engine.*
 
 ---
 
@@ -23,11 +23,11 @@
    ```bash
    npm install
    ```
-2. Start OmniFlow:
+2. Start Muse Forge:
    ```bash
    npm start
    ```
-   Or double-click `Start-Tool.bat` / run `OmniFlow.exe`.
+   Or double-click `Start-Tool.bat` / run `MuseForge.exe` (or `OmniFlow.exe`).
 
 3. Open Client Tool: `http://localhost:3000`
 4. Open Admin Control Panel: `http://localhost:3000/admin` (Default password: `admin`)
